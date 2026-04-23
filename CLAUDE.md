@@ -23,7 +23,7 @@ There is no dev server, build command, linter, or test suite.
 
 ## Git workflow
 
-Every meaningful change must be committed and pushed:
+**After every piece of work — no exceptions — commit and push so progress is never lost.**
 
 ```bash
 git add <files>
@@ -31,7 +31,11 @@ git commit -m "descriptive message"
 git push origin master
 ```
 
-Use bash (not PowerShell) for git — SSH auth is configured there. Git user: `thokasen / vaag1991@gmail.com`.
+- Use bash (not PowerShell) for git — SSH auth is configured there.
+- Git user: `thokasen / vaag1991@gmail.com`
+- Commit messages should be specific: what changed and why, not just "update file".
+- Push immediately after committing — do not batch pushes across multiple tasks.
+- If a task involves several logical steps, commit at each stable checkpoint rather than once at the end.
 
 ## Architecture: shooter.html
 
